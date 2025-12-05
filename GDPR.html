@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>GDPR e trasparenza nella Pubblica Amministrazione</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #f4f7f6 0%, #e8f5e9 100%);
+            color: #333;
+            line-height: 1.6;
+            animation: fadeIn 1s ease-in;
+        }
+          header h1 {
+            color: white; /* Conferma che il testo è bianco */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Aggiunta ombra per migliore leggibilità su sfondo immagine */
+        }  
+        header {
+            background: linear-gradient(135deg, #2e7d32 0%, #388e3c 100%);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            position: relative;
+            animation: slideDown 1s ease-out;
+        }
+          header {
+            background: linear-gradient(135deg, #2e7d32 0%, #388e3c 100%);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            position: relative;
+            animation: slideDown 1s ease-out;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #4caf50, #81c784);
+        }
+
+        nav {
+            background-color: #388e3c;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin: 0 10px;
+            font-weight: bold;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            animation: bounceIn 2s ease-out;
+        }
+
+        nav a:hover {
+            background-color: #2e7d32;
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        main {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            position: relative;
+            animation: slideUp 1.2s ease-out;
+        }
+        main::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 10px;
+            background: linear-gradient(90deg, #4caf50, #81c784);
+            border-radius: 15px 15px 0 0;
+        }
+
+        section.welcome {
+            text-align: center;
+            margin: 40px 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            animation: fadeInUp 1.5s ease-out;
+        }
+        section.welcome img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            animation: zoomIn 2s ease-out;
+        }
+
+        section.services {
+            margin: 40px 0;
+        }
+
+        article.service-box {
+            background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 100%);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 8px solid #388e3c;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            animation: slideInLeft 1.8s ease-out;
+        }
+        article.service-box:hover {
+            transform: translateY(-5px) scale(1.02);
+        }
+        article.service-box img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            float: right;
+            margin-left: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 2.5s ease-out;
+        }
+
+        .video-box {
+            margin-top: 30px;
+            text-align: center;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            animation: fadeInUp 2s ease-out;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 800px;
+            height: 450px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            animation: zoomIn 2.5s ease-out;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #2e7d32 0%, #388e3c 100%);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+            animation: slideUp 1s ease-out;
+        }
+
+        h1, h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+        h1 {
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            animation: textGlow 3s ease-in-out infinite alternate;
+        }
+        h2 {
+            font-size: 1.8em;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        /* Keyframes for animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slideInLeft {
+            from { transform: translateX(-100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes textGlow {
+            from { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); }
+            to { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3), 0 0 10px #4caf50; }
+        }
+
+        @media (max-width: 768px) {
+            main {
+                width: 95%;
+                padding: 20px;
+            }
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            article.service-box img {
+                float: none;
+                margin: 15px auto;
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cittadinanza attiva e sostenibilita'</h1>
+</header>
+
+<nav>
+     <a href="index.html">Cittadinanza attiva e sostenibilità</a>
+        <a href="Agenda2030.html">Obiettivi Agenda 2030 Energia e Città Sostenibili</a>
+        <a href="Funzioni.html">Funzioni esponenziali e sostenibilità</a>
+        <a href="GDPR.html">GDPR e trasparenza nella Pubblica Amministrazione</a>
+        <a href="Regole.html">Rispetto delle regole e responsabilità.</a>
+</nav>
+
+<main>
+    <section class="welcome">
+        <h1>GDPR e trasparenza nella Pubblica Amministrazione</h1>
+        <img src=https://www.appaltiecontratti.it/wp-content/uploads/gdpr-sansioni.jpg>
+    </section>
+
+    <section class="services">
+        <article class="service-box">
+            <img src="https://www.studiolegaledelliponti.eu/wp-content/uploads/2025/09/profilazione-gdpr-1047x667.jpg">
+            <h2>GDPR e trasparenza nella Pubblica Amministrazione</h2>
+            <p>La Pubblica Amministrazione deve garantire trasparenza senza violare il GDPR, che disciplina il trattamento dei dati personali anche quando la PA pubblica atti o risponde a richieste di accesso. Il GDPR impone principi chiave: liceità, limitazione della finalità, minimizzazione, proporzionalità e tutela dei dati particolari.
+
+Ciò significa che la PA può diffondere dati personali solo se una norma lo prevede e solo nella misura strettamente necessaria alla finalità di trasparenza; deve quindi oscurare dati eccedenti, evitare pubblicazioni massive e limitare la permanenza online degli atti.
+</p>
+        </article>
+</main>
+
+<footer>
+    <p>&copy; 2025 Copyright e Diritto d'Autore. Svolto da RICCARDO VESCO e PIETRO GALLOZZI.</p>
+</footer>
+
+</body>
+</html>

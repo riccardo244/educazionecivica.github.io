@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Copyright e Diritto d'Autore</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #f4f7f6 0%, #e8f5e9 100%);
+            color: #333;
+            line-height: 1.6;
+            animation: fadeIn 1s ease-in;
+        }
+     header h1 {
+            color: white; /* Conferma che il testo è bianco */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Aggiunta ombra per migliore leggibilità su sfondo immagine */
+        }   
+
+        header {
+            background: linear-gradient(135deg, #2e7d32 0%, #388e3c 100%);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            position: relative;
+            animation: slideDown 1s ease-out;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #4caf50, #81c784);
+        }
+        header {
+            background-color: #2e7d32; /* Verde scuro per dare una sensazione di protezione */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'); /* Immagine di foresta sostenibile senza tramonto */
+            background-size: cover;
+            background-position: center;
+        }
+
+        nav {
+            background-color: #388e3c;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin: 0 10px;
+            font-weight: bold;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            animation: bounceIn 2s ease-out;
+        }
+
+        nav a:hover {
+            background-color: #2e7d32;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        main {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            position: relative;
+            animation: slideUp 1.2s ease-out;
+        }
+        main::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 10px;
+            background: linear-gradient(90deg, #4caf50, #81c784);
+            border-radius: 15px 15px 0 0;
+        }
+
+        section.welcome {
+            text-align: center;
+            margin: 40px 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            animation: fadeInUp 1.5s ease-out;
+        }
+        section.welcome img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            animation: zoomIn 2s ease-out;
+        }
+
+        section.services {
+            margin: 40px 0;
+        }
+
+        article.service-box {
+            background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 100%);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 8px solid #388e3c;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            animation: slideInLeft 1.8s ease-out;
+        }
+        article.service-box:hover {
+            transform: translateY(-5px);
+        }
+        article.service-box img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            float: right;
+            margin-left: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 2.5s ease-out;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #2e7d32 0%, #388e3c 100%);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+            animation: slideUp 1s ease-out;
+        }
+
+        h1, h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+        h1 {
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            animation: textGlow 3s ease-in-out infinite alternate;
+        }
+        h2 {
+            font-size: 1.8em;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 5px;
+        }
+
+        /* Keyframes for animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slideInLeft {
+            from { transform: translateX(-100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes textGlow {
+            from { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); }
+            to { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3), 0 0 10px #4caf50; }
+        }
+
+        @media (max-width: 768px) {
+            main {
+                width: 95%;
+                padding: 20px;
+            }
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            article.service-box img {
+                float: none;
+                margin: 15px auto;
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cittadinanza attiva e sostenibilita'</h1>
+</header>
+
+<nav>
+      <a href="index.html">Cittadinanza attiva e sostenibilità</a>
+        <a href="Agenda2030.html">Obiettivi Agenda 2030 Energia e Città Sostenibili</a>
+        <a href="Funzioni.html">Funzioni esponenziali e sostenibilità</a>
+        <a href="GDPR.html">GDPR e trasparenza nella Pubblica Amministrazione</a>
+        <a href="Regole.html">Rispetto delle regole e responsabilità.</a>
+</nav>
+
+<main>
+    <section class="welcome">
+        <h1>Obiettivi Agenda 2030: Energia e Città Sostenibili</h1>
+        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Città sostenibile con energia rinnovabile">
+    </section>
+
+    <section class="services">
+        <article class="service-box">
+            <img src="https://polvese.it/wp-content/uploads/2017/10/agenda-2030-sviluppo-sostenibile-energia-pulita-accessibile-obiettivo-07.jpg">
+            <h2>Articolo numero 7</h2>
+            <p>L’Articolo 7 dell’Agenda 2030 riguarda l’accesso a energia pulita, sostenibile e moderna per tutti. L’obiettivo è garantire che ogni persona possa usufruire di fonti energetiche affidabili, a prezzi accessibili e a basso impatto ambientale. Include la promozione di energie rinnovabili, l’efficienza energetica e l’innovazione tecnologica, con l’attenzione a ridurre le disuguaglianze nell’accesso all’energia tra paesi e regioni.</p>
+    
+        </article>
+        
+        <article class="service-box">
+            <img src="https://e4k4c4x9.delivery.rocketcdn.me/it/wp-content/uploads/sites/3/2019/03/SDG-icon-IT-RGB-11.jpg.webp">
+            <h2>Articolo numero 11</h2>
+            <p>L’Obiettivo 11 dell’Agenda 2030 mira a rendere le città e gli insediamenti umani più inclusivi, sicuri, resilienti e sostenibili. Ciò implica migliorare l’accesso ai servizi di base, ai trasporti e alle infrastrutture, ridurre l’impatto ambientale urbano e aumentare la resilienza di abitazioni e comunità di fronte a disastri naturali, promuovendo al contempo spazi pubblici vivibili e la partecipazione dei cittadini nella pianificazione urbana.</p>
+        </article>
+        
+        <article class="service-box">
+            <img src="https://e4k4c4x9.delivery.rocketcdn.me/it/wp-content/uploads/sites/3/2019/03/SDG-icon-IT-RGB-14.jpg.webp">
+            <h2>Articolo numero 14</h2>
+             <p>L’Obiettivo 14 dell’Agenda 2030 riguarda la conservazione e l’uso sostenibile degli oceani, dei mari e delle risorse marine. Mira a prevenire l’inquinamento marino, proteggere gli ecosistemi acquatici, gestire in modo sostenibile la pesca e preservare la biodiversità, assicurando che gli oceani continuino a fornire risorse e benefici alle generazioni presenti e future.</p>
+            </article>
+        
+        <article class="service-box">
+            <img src="https://www.mus-e.it/wp-content/uploads/2019/08/icona16-768x768.png">
+            <h2>Articolo numero 16</h2>
+            <p>Goal 16 of the 2030 Agenda focuses on promoting peace, justice, and strong institutions. It aims to reduce all forms of violence, ensure access to justice for all, combat corruption, and build effective, accountable, and transparent institutions at all levels. The goal emphasizes the importance of inclusive decision-making, the rule of law, and protecting fundamental freedoms to create stable and peaceful societies.
+
+        </article>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Copyright e Diritto d'Autore. Svolto da RICCARDO VESCO e PIETRO GALLOZZI.</p>
+</footer>
+
+</body>
+</html>
